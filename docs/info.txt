@@ -1,0 +1,4 @@
+Sistema de mantenimiento industrial.
+Las válvulas deben revisarse cada seis meses.
+El departamento técnico realiza calibraciones.
+Los equipos deben inspeccionarse cada mes.
